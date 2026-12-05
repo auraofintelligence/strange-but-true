@@ -155,7 +155,7 @@ function htmlResponse(title, message) {
     '<body style="font-family: Arial, sans-serif; margin: 2rem; line-height: 1.5;">',
     `<h1>${title}</h1>`,
     `<p>${message}</p>`,
-    '<p><a href="https://auraofintelligence.github.io/strange-but-true/contact.html">Back to Strange but True</a></p>',
+    '<p><a href="https://strangebuttrue.xyz/contact.html">Back to Strange but True</a></p>',
     "</body>",
     "</html>",
   ].join("");

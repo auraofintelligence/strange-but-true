@@ -8,7 +8,7 @@ The website connects practical local services with independent research, music, 
 
 [Visit Strange but True](https://strangebuttrue.xyz/) | [Contact and enquiries](https://strangebuttrue.xyz/contact.html) | [Official Facebook page](https://www.facebook.com/sbt4183)
 
-**Documentation reviewed: 5 December 2026.** Domain and Meet Me on Straddie integration prepared alongside the existing site.
+**Documentation reviewed: 6 December 2026.** Domain and Meet Me on Straddie integration prepared alongside the existing site.
 
 ## Public domains and connected website
 
@@ -16,9 +16,8 @@ The website connects practical local services with independent research, music, 
 | --- | --- |
 | https://strangebuttrue.xyz/ | Canonical community and business interface for this existing Strange but True website |
 | https://meetmeonstraddie.strangebuttrue.xyz/ | Separate university invitation website with the full invitation, connected project reading and the Meet Me on Straddie tourism and events section |
-| https://auraofintelligence.github.io/strange-but-true/ | Existing GitHub Pages address retained as a fallback during domain activation |
 
-The apex domain belongs to this repository. Do not replace this site with the university invitation. The subdomain belongs to its standalone repository and Cloudflare deployment. Registrar nameserver activation and certificates must be checked independently before describing the custom domains as live.
+The apex domain belongs to this repository. Do not replace this site with the university invitation. The subdomain belongs to its standalone repository and Cloudflare deployment. Cloudflare custom-domain mappings and active TLS certificates for the apex, www and invitation subdomain were verified on 6 December 2026. The apex serves this business site over HTTPS.
 
 Meet Me on Straddie is a sole trader business thread within Strange but True. Proposed formats include meetings, discussion groups, workshops, events, project outings and individually arranged longer visits. No dates, prices, accommodation inventory, venue access or estate agent partnerships are represented as confirmed. Holiday rentals may be coordinated with willing local estate agents, subject to owner and property permissions. Setup, pack-down and cleaning may be arranged through suitable providers, with the proposed ready SET Co-op as a future coordination pathway rather than an operating service commitment.
 

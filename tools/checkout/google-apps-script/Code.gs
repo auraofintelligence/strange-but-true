@@ -16,7 +16,7 @@ const CHECKOUT_HEADERS = [
   "buyerEmail", "filePreference", "payloadJson", "providerId", "approvalUrl",
   "captureRequestId", "paymentReference", "paidAt", "notificationStatus", "lastErrorCode",
 ];
-const CHECKOUT_SITE = "https://auraofintelligence.github.io/strange-but-true/downloads.html#order-music";
+const CHECKOUT_SITE = "https://strangebuttrue.xyz/downloads.html#order-music";
 
 function doPost(e) {
   try {
@@ -507,7 +507,7 @@ function checkoutRedirect_(url, provider) {
 function checkoutPage_(title, message, orderId) {
   return HtmlService.createHtmlOutput(checkoutHtmlHead_(title) + "<h1>" + escapeCheckoutHtml_(title) + "</h1><p>"
     + escapeCheckoutHtml_(message) + "</p>" + (orderId ? "<p>Order reference: <strong>" + escapeCheckoutHtml_(orderId) + "</strong></p>" : "")
-    + '<p><a class="button" rel="noreferrer" target="_top" href="' + CHECKOUT_SITE + '">Return to the music catalogue</a></p><p><a href="https://auraofintelligence.github.io/strange-but-true/contact.html" target="_top" rel="noreferrer">Contact Luke</a></p></main></body></html>');
+    + '<p><a class="button" rel="noreferrer" target="_top" href="' + CHECKOUT_SITE + '">Return to the music catalogue</a></p><p><a href="https://strangebuttrue.xyz/contact.html" target="_top" rel="noreferrer">Contact Luke</a></p></main></body></html>');
 }
 
 function checkoutHtmlHead_(title) {
