@@ -235,3 +235,9 @@ The repository's crawler preferences permit search discovery, including OAI-Sear
 [Mutual Futures](https://auraofintelligence.github.io/mutual-futures/) connects this project with Luke Nathan Hayes's proposed mutual business succession, Try Everything Once, Intermittent Retirement, personal Aura of Intelligence, legal reflection, resilience, travel and wider civilisational horizon. The connection does not merge the projects or imply outside endorsement.
 
 [Source repository](https://github.com/auraofintelligence/mutual-futures) · [Project connections and sources](https://auraofintelligence.github.io/mutual-futures/sources.html)
+
+## Domain link verification, 6 December 2026
+
+The GitHub repository website field points to `https://strangebuttrue.xyz/`. The main site and invitation subdomain serve successfully over HTTPS through their existing Cloudflare Workers. The invitation now hands enquiry categories and messages to the main custom-domain form. No DNS records were changed.
+
+The contact and checkout Apps Script source templates now return visitors to the custom domain. Their separately hosted Google Apps Script deployments have not been changed by this website update; applying those template return-link changes to an existing deployment requires its own Apps Script release.
