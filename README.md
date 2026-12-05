@@ -6,9 +6,23 @@ Strange but True is the public business, creative and community-project doorway 
 
 The website connects practical local services with independent research, music, filmmaking, public speaking, leadership advisory and a wider portfolio of community and whole-system development work. Visitors can start with a small practical problem, explore the creative catalogue, or follow a project from the island to the wider world.
 
-[Visit Strange but True](https://auraofintelligence.github.io/strange-but-true/) | [Contact and enquiries](https://auraofintelligence.github.io/strange-but-true/contact.html) | [Official Facebook page](https://www.facebook.com/sbt4183)
+[Visit Strange but True](https://strangebuttrue.xyz/) | [Contact and enquiries](https://strangebuttrue.xyz/contact.html) | [Official Facebook page](https://www.facebook.com/sbt4183)
 
-**Documentation reviewed: 25 November 2026.** Based on the current main-branch site and its November updates.
+**Documentation reviewed: 5 December 2026.** Domain and Meet Me on Straddie integration prepared alongside the existing site.
+
+## Public domains and connected website
+
+| Address | Role |
+| --- | --- |
+| https://strangebuttrue.xyz/ | Canonical community and business interface for this existing Strange but True website |
+| https://meetmeonstraddie.strangebuttrue.xyz/ | Separate university invitation website with the full invitation, connected project reading and the Meet Me on Straddie tourism and events section |
+| https://auraofintelligence.github.io/strange-but-true/ | Existing GitHub Pages address retained as a fallback during domain activation |
+
+The apex domain belongs to this repository. Do not replace this site with the university invitation. The subdomain belongs to its standalone repository and Cloudflare deployment. Registrar nameserver activation and certificates must be checked independently before describing the custom domains as live.
+
+Meet Me on Straddie is a sole trader business thread within Strange but True. Proposed formats include meetings, discussion groups, workshops, events, project outings and individually arranged longer visits. No dates, prices, accommodation inventory, venue access or estate agent partnerships are represented as confirmed. Holiday rentals may be coordinated with willing local estate agents, subject to owner and property permissions. Setup, pack-down and cleaning may be arranged through suitable providers, with the proposed ready SET Co-op as a future coordination pathway rather than an operating service commitment.
+
+The contact form includes **Meet Me on Straddie** and **University invitation and collaboration** categories. The shared script accepts a recognised `topic` query value and a plain-text `message` of up to 12,000 characters, fills the existing enquiry form and leaves the visitor to review and send it. It does not submit automatically or create a booking. Existing public-speaking query support remains available.
 
 ## Business and service model
 
@@ -18,14 +32,15 @@ The approach is patient, practical and plain-speaking: help people become more c
 
 | Service | Scope |
 | --- | --- |
-| [Tech & AI](https://auraofintelligence.github.io/strange-but-true/tech-ai.html) | Device help, accounts, online safety and scam awareness, AI literacy, forms, everyday digital skills and more complex automation |
+| [Tech & AI](https://strangebuttrue.xyz/tech-ai.html) | Device help, accounts, online safety and scam awareness, AI literacy, forms, everyday digital skills and more complex automation |
 | Website and social setup | Practical sites, profiles, copy, images and digital systems for individuals, creators, sole traders and community groups; part of the Tech & AI service |
-| [Political & public leadership AI advisory](https://auraofintelligence.github.io/strange-but-true/political-ai-advisory.html) | Portfolio-specific research, AI-supported briefings, evidence, strategy and prototypes for elected representatives, councils, mayors and executive leaders |
-| [Public speaking](https://auraofintelligence.github.io/strange-but-true/public-speaking.html) | Keynotes, seminars, roundtables and workshops on A Fair Go in the Age of Superintelligence |
-| [Events & media](https://auraofintelligence.github.io/strange-but-true/events-media.html) | Projection, outdoor cinema, audio/video, meetings, podcast-style setups and practical support for local gatherings |
-| [Grants & local ideas](https://auraofintelligence.github.io/strange-but-true/grants-ideas.html) | Grant research, writing, project framing, business development and community planning |
-| [Music & downloads](https://auraofintelligence.github.io/strange-but-true/downloads.html) | Album packages, creative work and separately arranged physical copies |
-| [Market](https://auraofintelligence.github.io/strange-but-true/market.html) | Proposed low-pressure help desk, creative stall and digital noticeboard example |
+| [Political & public leadership AI advisory](https://strangebuttrue.xyz/political-ai-advisory.html) | Portfolio-specific research, AI-supported briefings, evidence, strategy and prototypes for elected representatives, councils, mayors and executive leaders |
+| [Public speaking](https://strangebuttrue.xyz/public-speaking.html) | Keynotes, seminars, roundtables and workshops on A Fair Go in the Age of Superintelligence |
+| [Meet Me on Straddie](https://meetmeonstraddie.strangebuttrue.xyz/) | Individually arranged conversations, tourism activities, workshops, gatherings and project outings, with connected university and community enquiries |
+| [Events & media](https://strangebuttrue.xyz/events-media.html) | Projection, outdoor cinema, audio/video, meetings, podcast-style setups and practical support for local gatherings |
+| [Grants & local ideas](https://strangebuttrue.xyz/grants-ideas.html) | Grant research, writing, project framing, business development and community planning |
+| [Music & downloads](https://strangebuttrue.xyz/downloads.html) | Album packages, creative work and separately arranged physical copies |
+| [Market](https://strangebuttrue.xyz/market.html) | Proposed low-pressure help desk, creative stall and digital noticeboard example |
 
 ### Published indicative pricing
 
@@ -50,7 +65,7 @@ Advice, research and prototypes support human judgement. These services do not i
 
 ## A Fair Go in the Age of Superintelligence
 
-The [speaking programme](https://auraofintelligence.github.io/strange-but-true/public-speaking.html) brings together more than a decade of independent research and development, with a particular emphasis on the opportunities and decisions facing Queensland before Brisbane 2032.
+The [speaking programme](https://strangebuttrue.xyz/public-speaking.html) brings together more than a decade of independent research and development, with a particular emphasis on the opportunities and decisions facing Queensland before Brisbane 2032.
 
 Its eight connected themes run from the personal to the planetary:
 
@@ -69,7 +84,7 @@ See the [independent UNGA81 contribution](https://auraofintelligence.github.io/U
 
 ## Community Ledger: explore the work and follow the connections
 
-The [Community Ledger](https://auraofintelligence.github.io/strange-but-true/community-ledger.html) is now a searchable, geographically organised project directory as well as a home for proposed community-contribution pathways.
+The [Community Ledger](https://strangebuttrue.xyz/community-ledger.html) is now a searchable, geographically organised project directory as well as a home for proposed community-contribution pathways.
 
 As of this review it contains **108 project cards**, grouped into 39 local, 29 Australian and 40 global entries. These are directory entries, not a count of completed businesses or formally adopted projects. Some are earlier concepts, complementary editions or links to umbrella collections.
 
@@ -94,7 +109,7 @@ Neither pathway is a requirement for ordinary business enquiries, service paymen
 
 ## Music and creative catalogue
 
-The [downloads page](https://auraofintelligence.github.io/strange-but-true/downloads.html) presents the work of i C. Infinity and links to the separate [Music Universe](https://auraofintelligence.github.io/i-C-infinity-music-universe/).
+The [downloads page](https://strangebuttrue.xyz/downloads.html) presents the work of i C. Infinity and links to the separate [Music Universe](https://auraofintelligence.github.io/i-C-infinity-music-universe/).
 
 | Album | Published catalogue status |
 | --- | --- |
@@ -139,7 +154,7 @@ Full deployment, security considerations and test instructions: [Digital album c
 
 ## Film Club World and media experiments
 
-[Film Club World](https://auraofintelligence.github.io/strange-but-true/film-club-world.html) separates exploratory filmmaking and community screen culture from the priced Events & Media service.
+[Film Club World](https://strangebuttrue.xyz/film-club-world.html) separates exploratory filmmaking and community screen culture from the priced Events & Media service.
 
 It brings together phone-first filmmaking, short-film prompts, local screenings, documentary preparation, future Quandamooka Film Festival ideas, AI-assisted production and playful podcast visual identities. The Two Dogs Podcast and Straddie Content Assets Kit links support further planning and equipment organisation.
 
@@ -147,11 +162,11 @@ These are creative invitations and production concepts. Festival arrangements, c
 
 ## Contact, feedback and the future AI guide
 
-- [Contact](https://auraofintelligence.github.io/strange-but-true/contact.html): enquiries, meeting requests and speaking/advisory handoff. The source has a configured Google Apps Script form action; the page describes the inbox and form sheet connection. A preferred date/time is a request, not a confirmed booking.
-- [Feedback](https://auraofintelligence.github.io/strange-but-true/feedback.html): feedback and suggestions, with an Apps Script form action. Its delivery must be verified independently.
-- [AI Guide](https://auraofintelligence.github.io/strange-but-true/ai-guide.html): an existing static guide and future assistant specification, including approved public knowledge, service triage, safe-answer boundaries and human handoff.
+- [Contact](https://strangebuttrue.xyz/contact.html): enquiries, meeting requests and speaking/advisory handoff. The source has a configured Google Apps Script form action; the page describes the inbox and form sheet connection. A preferred date/time is a request, not a confirmed booking.
+- [Feedback](https://strangebuttrue.xyz/feedback.html): feedback and suggestions, with an Apps Script form action. Its delivery must be verified independently.
+- [AI Guide](https://strangebuttrue.xyz/ai-guide.html): an existing static guide and future assistant specification, including approved public knowledge, service triage, safe-answer boundaries and human handoff.
 - Browser voice dictation and speech synthesis helpers are available where supported and permitted. They are not the proposed live AI/avatar assistant.
-- [Privacy](https://auraofintelligence.github.io/strange-but-true/privacy.html), [Terms](https://auraofintelligence.github.io/strange-but-true/terms.html), [Thank you](https://auraofintelligence.github.io/strange-but-true/thank-you.html) and [Refer](https://auraofintelligence.github.io/strange-but-true/refer.html) provide supporting business and sharing pathways.
+- [Privacy](https://strangebuttrue.xyz/privacy.html), [Terms](https://strangebuttrue.xyz/terms.html), [Thank you](https://strangebuttrue.xyz/thank-you.html) and [Refer](https://strangebuttrue.xyz/refer.html) provide supporting business and sharing pathways.
 
 The contact/feedback Apps Script source separates form types into sheet tabs and handles submissions. Do not send passwords, recovery phrases, private keys, one-time codes, payment credentials or sensitive identity documents through public forms. Personal work, data handling and retention should be agreed for the actual engagement.
 
@@ -201,7 +216,7 @@ The public site, service information, portfolio directory, album selector, speak
 
 Review current form delivery, business and insurance arrangements, consumer terms, privacy practices and actual service availability before making additional commitments. Meta commerce is a proposed integration, not a verified live store.
 
-Search discovery is partially implemented: the repository includes crawler rules and a sitemap currently listing the homepage and speaking page only. Expanding the sitemap to cover the other public pages is a potential maintenance task. The README update does not change the sitemap, site code, payment configuration or any external deployment.
+Search discovery includes canonical links for the custom apex domain, crawler preferences and a sitemap covering the public HTML pages. Custom-domain activation is separate from these source changes. Existing payment configuration and backend deployment are unchanged.
 
 ## Licence and attribution
 

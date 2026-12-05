@@ -1670,3 +1670,27 @@ p {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+
+.straddie-invitation {
+  align-items: center;
+  background: linear-gradient(120deg, rgba(143, 77, 255, .16), rgba(95, 216, 255, .08));
+  border: 1px solid rgba(95, 216, 255, .26);
+  border-radius: 18px;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  margin: 2rem auto;
+  max-width: calc(var(--max-width) - 2.5rem);
+  padding: 2rem;
+}
+.straddie-invitation h2 { font: 900 clamp(1.65rem, 3vw, 2.4rem)/1.12 var(--heading); margin: .5rem 0 1rem; }
+.straddie-invitation p { color: var(--muted-light); }
+.straddie-invitation-notes { display: grid; gap: .65rem; }
+.straddie-invitation-notes > span { border-left: 3px solid var(--idea-gold); padding-left: .8rem; color: var(--minjerribah-aqua); font-weight: 700; }
+.straddie-invitation-notes p { font-size: .9rem; margin: .5rem 0 0; }
+.nav-links { flex-wrap: wrap; justify-content: flex-end; }
+@media (max-width: 880px) {
+  .straddie-invitation { grid-template-columns: 1fr; margin: 1.25rem; padding: 1.4rem; gap: 1.25rem; }
+  .nav-links { justify-content: flex-start; }
+}

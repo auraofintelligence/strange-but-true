@@ -16,7 +16,21 @@ const guideResponse = document.querySelector("[data-guide-response]");
 const guideLink = document.querySelector("[data-guide-link]");
 
 const speakingEnquiry = document.querySelector('form input[name="form_type"][value="enquiry"]')?.form;
-if (speakingEnquiry && new URLSearchParams(window.location.search).get("engagement") === "speaking") {
+const enquiryQuery = new URLSearchParams(window.location.search);
+if (speakingEnquiry) {
+  const topic = speakingEnquiry.querySelector('select[name="topic"]');
+  const message = speakingEnquiry.querySelector('textarea[name="message"]');
+  const requestedTopic = enquiryQuery.get("topic");
+  const requestedMessage = enquiryQuery.get("message");
+  if (topic && Array.from(topic.options).some(option => option.value === requestedTopic)) {
+    topic.value = requestedTopic;
+  }
+  if (message && !message.value && requestedMessage && requestedMessage.length <= 12000) {
+    message.value = requestedMessage;
+  }
+}
+
+if (speakingEnquiry && enquiryQuery.get("engagement") === "speaking" && !enquiryQuery.has("topic")) {
   const topic = speakingEnquiry.querySelector('select[name="topic"]');
   const message = speakingEnquiry.querySelector('textarea[name="message"]');
   if (topic) topic.value = "Public speaking engagement";
@@ -33,7 +47,9 @@ if (speakingEnquiry && new URLSearchParams(window.location.search).get("engageme
 document.querySelectorAll("[data-enquiry-topic]").forEach((link) => {
   link.addEventListener("click", () => {
     const topic = speakingEnquiry?.querySelector('select[name="topic"]');
-    if (topic) topic.value = link.dataset.enquiryTopic;
+    if (topic && Array.from(topic.options).some(option => option.value === link.dataset.enquiryTopic)) {
+      topic.value = link.dataset.enquiryTopic;
+    }
   });
 });
 
