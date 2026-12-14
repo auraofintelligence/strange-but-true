@@ -1,6 +1,7 @@
 # Search discovery grants no additional reuse, commercial or AI-training rights.
 # The project's existing licence and third-party terms continue to apply.
-# Licence: https://github.com/auraofintelligence/strange-but-true/blob/main/LICENCE.md
+# Licence guide: https://strangebuttrue.xyz/licence.html
+# Full licence: https://github.com/auraofintelligence/strange-but-true/blob/main/LICENCE.md
 # Shared-host crawl rules: https://auraofintelligence.github.io/robots.txt
 
 User-agent: *

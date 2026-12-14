@@ -8,6 +8,14 @@ The website connects practical local services with independent research, music, 
 
 [Visit Strange but True](https://strangebuttrue.xyz/) | [Contact and enquiries](https://strangebuttrue.xyz/contact.html) | [Official Facebook page](https://www.facebook.com/sbt4183)
 
+> **Strange But True Public Source Licence**
+>
+> Original work in this repository is available for personal and permitted non-commercial use with clear credit, subject to the full licence. Commercial, institutional, government, client and employer use requires Luke Nathan Hayes's written permission. Across the connected projects, check each project's own licence, agreements and third-party terms.
+>
+> [Licence and project coverage](https://strangebuttrue.xyz/licence.html) · [Full licence](LICENCE.md) · [Ask about permission](https://strangebuttrue.xyz/contact.html?topic=Licence%20or%20reuse%20permission#contact-form-title)
+
+**Licence documentation reviewed: 15 December 2026.** The website licence hub and this README explain the existing terms and how they apply across connected projects.
+
 **Documentation reviewed: 6 December 2026.** Domain and Meet Me on Straddie integration prepared alongside the existing site.
 
 ## Public domains and connected website
@@ -19,9 +27,9 @@ The website connects practical local services with independent research, music, 
 
 The apex domain belongs to this repository. Do not replace this site with the university invitation. The subdomain belongs to its standalone repository and Cloudflare deployment. Cloudflare custom-domain mappings and active TLS certificates for the apex, www and invitation subdomain were verified on 6 December 2026. The apex serves this business site over HTTPS.
 
-Meet Me on Straddie is a sole trader business thread within Strange but True. Proposed formats include meetings, discussion groups, workshops, events, project outings and individually arranged longer visits. No dates, prices, accommodation inventory, venue access or estate agent partnerships are represented as confirmed. Holiday rentals may be coordinated with willing local estate agents, subject to owner and property permissions. Setup, pack-down and cleaning may be arranged through suitable providers, with the proposed ready SET Co-op as a future coordination pathway rather than an operating service commitment.
+Meet Me on Straddie is a sole trader business thread within Strange but True. Proposed formats include meetings, discussion groups, workshops, events, project outings and individually arranged longer visits. No dates, prices, accommodation inventory, venue access or estate agent partnerships are represented as confirmed. Holiday rentals may be coordinated with willing local estate agents, subject to owner and property permissions. Setup, pack-down and cleaning may be arranged through suitable providers, with the proposed Ready SET Co-op as a future coordination pathway rather than an operating service commitment.
 
-The contact form includes **Meet Me on Straddie** and **University invitation and collaboration** categories. The shared script accepts a recognised `topic` query value and a plain-text `message` of up to 12,000 characters, fills the existing enquiry form and leaves the visitor to review and send it. It does not submit automatically or create a booking. Existing public-speaking query support remains available.
+The contact form includes **Meet Me on Straddie**, **University invitation and collaboration** and **Licence or reuse permission** categories. The shared script accepts a recognised `topic` query value and a plain-text `message` of up to 12,000 characters, fills the existing enquiry form and leaves the visitor to review and send it. It does not submit automatically or create a booking. Existing public-speaking query support remains available.
 
 ## Business and service model
 
@@ -89,7 +97,7 @@ As of this review it contains **108 project cards**, grouped into 39 local, 29 A
 
 | Geography | Selected areas of work |
 | --- | --- |
-| Minjerribah, Redlands and Moreton Bay | Community club builder, Ballow Road Sand & Screen Hub, events and filmmaking, 7-Mile planning, Straddie Tenders Lab, Stradbroke Grants Lab, ready SET Co-op Cultural Intelligence Node and Trust Hub, disaster resilience, noticeboard network, shared table, wildlife rescue, ferry terminal, clean energy, materials recovery, digital twins and subterranean systems |
+| Minjerribah, Redlands and Moreton Bay | Community club builder, Ballow Road Sand & Screen Hub, events and filmmaking, 7-Mile planning, Straddie Tenders Lab, Stradbroke Grants Lab, Ready SET Co-op Cultural Intelligence Node and Trust Hub, disaster resilience, noticeboard network, shared table, wildlife rescue, ferry terminal, clean energy, materials recovery, digital twins and subterranean systems |
 | Australia | P4A, Oceania Lab, Native Nations, Australian Legal Engine, legal memory, C-Hours, Mutual Futures, Installing the Missing Middle, Escape Room Team Building, Aura Genesis, Verse Box, teacher training, tourism, children in care, adaptive whole-of-life support, Aura hardware and architecture, 500 Queens Venture Capital and Sovereign Music Australia |
 | Global | GAJRA Earth, Future of Life 2045, global founder and travel atlases, worldwide contact system, JRA Product Engine, Mineral Moonshots, Civilisation of Sand, Extreme Matter Atlas, AUKUS Space Gambit, Virtual Solar Swarm, space weather and micronova research, creative studios, music, writing, relationships and independent work records |
 
@@ -171,7 +179,7 @@ The contact/feedback Apps Script source separates form types into sheet tabs and
 
 ## Website structure and technical architecture
 
-This is a static, responsive GitHub Pages site with 18 HTML pages, shared CSS and browser JavaScript. No framework build, package install or site database is required for local static browsing. External services are separately deployed.
+This is a static, responsive website with 19 HTML pages, shared CSS and browser JavaScript. The public custom domain is served by the `strange-but-true` Cloudflare Worker, using an uploaded static asset bundle; this repository holds the source. No framework build, package install or site database is required for local static browsing. External services are separately deployed. A GitHub commit updates the source; publishing the live website also requires a Cloudflare asset deployment.
 
 | File or directory | Purpose |
 | --- | --- |
@@ -186,6 +194,7 @@ This is a static, responsive GitHub Pages site with 18 HTML pages, shared CSS an
 | `contact.html`, `feedback.html`, `contact-apps-script.gs` | Enquiry, meeting and feedback forms and backend source |
 | `ai-guide.html` | Static guidance and future assistant boundaries |
 | `privacy.html`, `terms.html`, `thank-you.html`, `refer.html` | Business terms, privacy and supporting pages |
+| `licence.html`, `LICENCE.md` | Public licence hub, project coverage, reuse guidance and full licence terms |
 | `styles.css`, `speaking.css`, `script.js`, `assets/` | Shared responsive navigation, styling, interaction, logos, icons, WebP imagery and creative media |
 | `robots.txt`, `sitemap.xml` | Search discovery and crawler preferences |
 | `META-COMMERCE-SETUP.md` | Proposed Meta commerce setup |
@@ -219,13 +228,52 @@ Search discovery includes canonical links for the custom apex domain, crawler pr
 
 ## Licence and attribution
 
-This repository uses the [Strange But True Public Source Licence](LICENCE.md).
+This repository uses the **[Strange But True Public Source Licence](LICENCE.md)**. The [website licence hub](https://strangebuttrue.xyz/licence.html) brings together project coverage, reuse guidance, attribution and permission enquiries.
 
 Copyright (c) 2026 Luke Nathan Hayes / Strange But True / Aura of Intelligence. All rights reserved except as allowed by that licence.
 
-**Public source, not open source.** Personal, educational, artistic, research, community and other non-commercial use is permitted subject to the licence and attribution requirements. Commercial, corporate, institutional, government and other restricted uses require written permission from Luke Nathan Hayes. Commercial AI training and commercial AI products are not authorised by public visibility or crawler access.
+### One banner, many projects
 
-Personal outputs created using the tools belong to their creators. Third-party material retains its own rights. Music purchases are subject to the separate purchase terms and do not authorise redistribution or commercial use. No endorsement or affiliation is implied by linked projects.
+Strange but True connects Luke Nathan Hayes's business, creative work and wider projects, including Aura of Intelligence. The licence covers original material by Luke Nathan Hayes / Strange But True / Aura of Intelligence in this repository and in other projects that explicitly adopt it. A project's name or link in the directory does not replace its own licence.
+
+For another project, check its `LICENCE`, `LICENSE` or README, any separate agreement and any notices attached to particular files or assets. Third-party libraries, fonts, APIs, platforms, services and embedded material retain their own licences. The connection between projects does not imply outside endorsement, affiliation or permission to use someone else's work.
+
+### What you can do and when to ask
+
+**This is a public source licence, not an open-source licence.** The table summarises the existing [full terms](LICENCE.md), including their attribution, harmful-use, misleading-use and warranty provisions.
+
+| Use | Permission under the licence |
+| --- | --- |
+| Personal and other permitted non-commercial use | View, share, clone, study, reference and adapt original work. Give clear credit when using or adapting it. |
+| Personal AI assistance | Use a personal AI assistant to read, explain or adapt the work for those permitted non-commercial purposes. |
+| Commercial, corporate, institutional, government, startup, agency, client or employer use | Obtain written permission from Luke Nathan Hayes first. This includes use in products, services, courses, consulting, internal tools and commercial infrastructure. |
+| Commercial AI use | Written permission is required for commercial training, datasets, embeddings, knowledge bases, agents, model products and evaluation systems. |
+
+Educational, artistic, research and community examples remain subject to the full licence. Institutional, government, client and employer purposes still require permission, including where no payment changes hands. Public visibility, free access and search discovery grant no additional commercial or AI-training rights.
+
+Personal outputs created using the tools belong to their creators. Project material and third-party material included in an output keep their applicable terms. Music purchases follow the separate [purchase terms](https://strangebuttrue.xyz/terms.html) and do not authorise redistribution or commercial use. Names, screenshots, music, writing, images and other brand material must not be used to imply endorsement, partnership or approval.
+
+### How to give credit
+
+For this repository, use:
+
+```text
+Based on strange-but-true by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+Original project: https://github.com/auraofintelligence/strange-but-true
+Used under the Strange But True Public Source Licence.
+```
+
+For another project that adopts this licence, replace both bracketed fields with that project's exact title and original URL, and follow any attribution wording in its own licence:
+
+```text
+Based on [EXACT PROJECT TITLE] by Luke Nathan Hayes / Strange But True / Aura of Intelligence.
+Original project: [EXACT ORIGINAL PROJECT URL]
+Used under the Strange But True Public Source Licence.
+```
+
+### Request permission
+
+[Ask about a licence or reuse permission](https://strangebuttrue.xyz/contact.html?topic=Licence%20or%20reuse%20permission#contact-form-title). Include the project title and URL, the material you want to use, who will use it and what you intend to do. Permission may be granted, denied, limited, priced or covered by a separate written agreement.
 
 The repository's crawler preferences permit search discovery, including OAI-SearchBot and Claude-SearchBot, while disallowing GPTBot, ClaudeBot and Google-Extended. Search discovery grants no additional reuse, commercial or AI-training rights.
 
