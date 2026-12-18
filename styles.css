@@ -160,6 +160,35 @@ a {
   max-width: 620px;
 }
 
+.sandy-summer {
+  margin-top: 1.6rem;
+  padding-left: 1.1rem;
+  border-left: 4px solid var(--idea-gold);
+  line-height: 1.4;
+}
+.sandy-summer .eyebrow { color: var(--idea-gold); margin-bottom: .35rem; }
+.sandy-summer h2 { font-size: clamp(1.55rem, 3vw, 2rem); margin-bottom: .55rem; }
+.sandy-summer h2 a { color: inherit; text-decoration: none; }
+.sandy-summer h2 a:hover { text-decoration: underline; }
+.sandy-summer > a {
+  display: inline-block;
+  margin-top: .85rem;
+  padding: .65rem .85rem;
+  background: var(--idea-gold);
+  color: var(--night-ink);
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+}
+.sandy-summer > a:hover { background: var(--soft-white); }
+.island-work {
+  margin-top: 1.6rem;
+  display: grid;
+  gap: .7rem;
+  color: var(--muted-light);
+}
+.island-work a { color: var(--true-cyan); font-weight: 700; text-underline-offset: .22em; }
+
 .hero-followup {
   display: grid;
   gap: 1.35rem;
